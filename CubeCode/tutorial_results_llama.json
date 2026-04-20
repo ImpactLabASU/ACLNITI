@@ -1,0 +1,65 @@
+{
+  "provider": "ollama",
+  "model": "phi4:latest",
+  "corners": {
+    "passed": false,
+    "attempts": 10
+  },
+  "moves": {
+    "R": {
+      "passed": false,
+      "attempts": 10
+    },
+    "R'": {
+      "passed": false,
+      "attempts": 10
+    },
+    "U": {
+      "passed": false,
+      "attempts": 10
+    },
+    "U'": {
+      "passed": false,
+      "attempts": 10
+    },
+    "F": {
+      "passed": false,
+      "attempts": 10
+    },
+    "F'": {
+      "passed": false,
+      "attempts": 10
+    },
+    "B": {
+      "passed": false,
+      "attempts": 10
+    },
+    "B'": {
+      "passed": false,
+      "attempts": 10
+    },
+    "L": {
+      "passed": false,
+      "attempts": 10
+    },
+    "L'": {
+      "passed": false,
+      "attempts": 10
+    },
+    "Y": {
+      "passed": false,
+      "attempts": 10
+    }
+  },
+  "sequences": {
+    "passed": false,
+    "attempts": 10
+  },
+  "steps": {
+    "step1": {
+      "passed": false,
+      "attempts": 10
+    }
+  },
+  "final_solve": false
+}
